@@ -1,0 +1,32 @@
+[
+    {
+      "test_case": "TC1",
+      "name": "suresh@xyz.com", 
+      "password": "Welcome@123",
+      "exp_result":"Log out"
+    },
+    { 
+        "test_case": "TC2",
+        "name": "abc@xyz.com", 
+        "password": "Welcome@123",
+        "exp_result":"No customer account found"
+      },
+      { 
+        "test_case": "TC3",
+        "name": "suresh@xyz.com", 
+        "password": "admin123",
+        "exp_result":"No customer account found"
+      },
+      { 
+        "test_case": "TC4",
+        "name": "suresh@xyz.com", 
+        "password": "",
+        "exp_result":"The credentials provided are incorrect"
+      },
+      { 
+        "test_case": "TC5",
+        "name": "", 
+        "password": "suresh@xyz.com",
+        "exp_result":"No customer account found"
+      }
+  ]
